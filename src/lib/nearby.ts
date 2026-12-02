@@ -1,9 +1,10 @@
 import type { Locale } from '@/i18n/routing';
+import photoData from './nearby-photos.json';
 
 type Guide = readonly [name: string, history: string, highlights: string, visit: string, photoTip: string];
 export type Area = 'kupittaa' | 'old-town' | 'centre' | 'river';
 type Operator = 'city' | 'sports' | 'museum' | 'parishes' | 'fari' | 'avan' | 'sibelius' | 'etthem' | 'art' | 'forum' | 'unknown';
-type Photo = { url: string; source: string; credit: string; license: string; licenseUrl: string };
+type Photo = { url: string; source: string; credit: string; license?: string; licenseUrl?: string };
 
 type Place = {
   slug: string;
@@ -15,6 +16,8 @@ type Place = {
   photo?: Photo;
 };
 
+const nearbyPhotos: Partial<Record<string, Photo>> = photoData;
+
 const parks = 'https://www.turku.fi/en/outdoor-recreation-and-hiking/parks';
 const museumGuide = 'https://en.visitturku.fi/museums-turku';
 
@@ -22,7 +25,7 @@ function place(
   slug: string, area: Area, mapName: string, operator: Operator, source: string,
   en: Guide, fi: Guide, sv: Guide, zh: Guide, photo?: Photo,
 ): Place {
-  return { slug, area, mapName, operator, source, text: { en, fi, sv, zh }, photo };
+  return { slug, area, mapName, operator, source, text: { en, fi, sv, zh }, photo: photo ?? nearbyPhotos[slug] };
 }
 
 export const places = [
