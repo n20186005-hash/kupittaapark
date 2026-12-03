@@ -1,28 +1,15 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations } from 'next-intl';
 import { ATTRACTION } from '@/lib/site';
 import { useState, useCallback } from 'react';
 
-const photos = [
-  { src: '/gallery/images (1).jpg', alt: '库皮塔公园全景' },
-  { src: '/gallery/images (2).jpg', alt: '中央林荫步道' },
-  { src: '/gallery/images (3).jpg', alt: '湖泊沿岸' },
-  { src: '/gallery/images (4).jpg', alt: '圣泉区域' },
-  { src: '/gallery/images (5).jpg', alt: '百年古树' },
-  { src: '/gallery/images (6).jpg', alt: '户外泳池' },
-  { src: '/gallery/images (7).jpg', alt: '儿童迷你城市' },
-  { src: '/gallery/images (8).jpg', alt: '草坪休闲区' },
-  { src: '/gallery/images (9).jpg', alt: '花园景观' },
-  { src: '/gallery/images (10).jpg', alt: '湖光倒影' },
-  { src: '/gallery/images (11).jpg', alt: '雕塑与纪念碑' },
-  { src: '/gallery/images (12).jpg', alt: '夜景灯光' },
-  { src: '/gallery/images (13).jpg', alt: '户外音乐会' },
-  { src: '/gallery/images (14).jpg', alt: '冬日风光' },
-];
+const photos = Array.from({ length: 14 }, (_, index) => `/gallery/images (${index + 1}).jpg`);
 
 export default function Gallery() {
   const t = useTranslations('gallery');
+  const controls = useTranslations('controls');
+  const captions = t.raw('captions') as string[];
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const [showAll, setShowAll] = useState(false);
@@ -63,15 +50,15 @@ export default function Gallery() {
                   }}
                 >
                   <img
-                    src={photo.src}
-                    alt={photo.alt}
+                    src={photo}
+                    alt={captions[i]}
                     className="w-full h-full object-cover rounded-lg"
                     style={{ minHeight: i === 0 ? '400px' : '180px' }}
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors rounded-lg flex items-end">
                     <p className="text-white text-sm p-3 opacity-0 group-hover:opacity-100 transition-opacity">
-                      {photo.alt}
+                      {captions[i]}
                     </p>
                   </div>
                 </div>
@@ -81,7 +68,7 @@ export default function Gallery() {
             <button
               onClick={goToPrevious}
               className="absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-              aria-label="Previous photo"
+              aria-label={controls('previousPhoto')}
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <polyline points="15 18 9 12 15 6" />
@@ -90,7 +77,7 @@ export default function Gallery() {
             <button
               onClick={goToNext}
               className="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-              aria-label="Next photo"
+              aria-label={controls('nextPhoto')}
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <polyline points="9 18 15 12 9 6" />
@@ -138,7 +125,7 @@ export default function Gallery() {
           <button
             onClick={closeLightbox}
             className="absolute top-4 right-4 w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Close lightbox"
+            aria-label={controls('closePhoto')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <line x1="18" y1="6" x2="6" y2="18" />
@@ -149,7 +136,7 @@ export default function Gallery() {
           <button
             onClick={(e) => { e.stopPropagation(); goToPrevious(); }}
             className="absolute left-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Previous photo"
+            aria-label={controls('previousPhoto')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <polyline points="15 18 9 12 15 6" />
@@ -157,8 +144,8 @@ export default function Gallery() {
           </button>
 
           <img
-            src={photos[currentIndex].src}
-            alt={photos[currentIndex].alt}
+            src={photos[currentIndex]}
+            alt={captions[currentIndex]}
             className="max-w-[90vw] max-h-[85vh] object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}
           />
@@ -166,7 +153,7 @@ export default function Gallery() {
           <button
             onClick={(e) => { e.stopPropagation(); goToNext(); }}
             className="absolute right-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Next photo"
+            aria-label={controls('nextPhoto')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <polyline points="9 18 15 12 9 6" />

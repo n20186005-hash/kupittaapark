@@ -1,4 +1,12 @@
 {
+  "controls": {
+    "language": "Vaihda kieltä",
+    "theme": "Vaihda väriteemaa",
+    "previousPhoto": "Edellinen kuva",
+    "nextPhoto": "Seuraava kuva",
+    "closePhoto": "Sulje suurennettu kuva",
+    "cookieToggle": "Muuta asetusta {label}"
+  },
   "meta": {
     "title": "Kupittaanpuisto Turku – Tekemistä, leikkipuistot ja saapuminen",
     "description": "Tutustu Kupittaanpuistoon Turussa: leikkipuistot, Seikkailupuisto, lintulammikko, minigolf ja saapumisohjeet. Vinkit koko perheelle."
@@ -200,7 +208,13 @@
       "Vuosisatoja vanhat puut",
       "Ulkouimala",
       "Lasten leikkipaikka",
-      "Nurmikenttä"
+      "Nurmikenttä",
+      "Puutarhamaisema",
+      "Heijastuksia veden pinnalla",
+      "Veistoksia ja muistomerkkejä",
+      "Valaistus iltahämärässä",
+      "Ulkoilmakonsertti",
+      "Talvimaisema"
     ],
     "viewAll": "Katso Google Mapsissa",
     "showAll": "Näytä kaikki kuvat",
@@ -346,7 +360,7 @@
       {
         "slug": "leikkipuisto",
         "title": "Leikkipuistot ja perheet",
-        "desc": "Kupittaanlahden leikkipaikka, liikennepuisto ja Seikkailupuisto."
+        "desc": "Kupittaanlähteen leikkipaikka, liikennepuisto ja Seikkailupuisto."
       },
       {
         "slug": "minigolf",
@@ -365,13 +379,13 @@
       }
     ],
     "leikkipuisto": {
-      "metaTitle": "Kupittaanpuiston leikkipaikat – Kupittaanlahti & liikennepuisto, Turku",
-      "metaDescription": "Kupittaanlahden leikkipaikka, liikennepuisto ja Seikkailupuisto Kupittaanpuistossa Turkussa: sijainti, aukiolo, ikäsuositukset ja vinkit perheille.",
+      "metaTitle": "Kupittaanpuiston leikkipaikat – Kupittaanlähde & liikennepuisto, Turku",
+      "metaDescription": "Kupittaanlähteen leikkipaikka, liikennepuisto ja Seikkailupuisto Kupittaanpuistossa Turkussa: sijainti, aukiolo, ikäsuositukset ja vinkit perheille.",
       "title": "Leikkipaikat ja perhepalvelut",
-      "intro": "Kupittaanpuisto on yksi Turun parhaista perhekohteista, sillä useita eri-ikäisille sopivia tiloja on samalla alueella. Kaupungin ylläpitämä Kupittaanlahden leikkipaikka sijaitsee Kupittaankadun kävelyskäytävän varrella puiston länsipäässä. Lähellä on myös lastenkulttuurikeskus Färin ylläpitämä Seikkailupuisto sekä liikennepuisto, jossa lapset harjoittelevat liikennesääntöjä pienoiskoossa.",
+      "intro": "Kupittaanpuisto on yksi Turun parhaista perhekohteista, sillä useita eri-ikäisille sopivia tiloja on samalla alueella. Kaupungin ylläpitämä Kupittaanlähteen leikkipaikka sijaitsee Kupittaankadun kävelyskäytävän varrella puiston länsipäässä. Lähellä on myös lastenkulttuurikeskus Färin ylläpitämä Seikkailupuisto sekä liikennepuisto, jossa lapset harjoittelevat liikennesääntöjä pienoiskoossa.",
       "blocks": [
         {
-          "title": "Kupittaanlahden leikkipaikka",
+          "title": "Kupittaanlähteen leikkipaikka",
           "content": "Osoite: Kupittaankatu 2, 20520 Turku. Leikkipaikka sijaitsee Kupittaankadun alun kävelyskäytävän varrella, ja viikonpäivien aamuisin siellä on kaupungin ohjattua toimintaa. Muiden aikojen laitteet ovat käytettävissä kuten muuallakin puistossa, ja alue on avoin ja maksuton."
         },
         {
@@ -390,7 +404,7 @@
       "faq": [
         {
           "q": "Missä leikkipaikka on?",
-          "a": "Kupittaanlahden leikkipaikka on osoitteessa Kupittaankatu 2, 20520 Turku, Kupittaankadun alun kävelyskäytävän varrella."
+          "a": "Kupittaanlähteen leikkipaikka on osoitteessa Kupittaankatu 2, 20520 Turku, Kupittaankadun alun kävelyskäytävän varrella."
         },
         {
           "q": "Milloin se on auki?",
@@ -414,7 +428,7 @@
       "metaTitle": "Kupittaanpuiston minigolf – Sijainti, kausi & hinnat, Turku",
       "metaDescription": "Kupittaanpuiston minigolf Turkussa: osoite Kupittaankatu 10, kausi, hinnasto ja miten se eroaa maksuttomasta puistosta.",
       "title": "Kupittaanpuiston minigolf",
-      "intro": "Kupittaanpuiston minigolf on puiston sisällä oleva erillinen kohde, jota pyörittää oma yrittäjänsä. Se ei kuulu kaupungin maksuttomaan puistotarjontaan, joten radalla on oma kautensa, aukiolonsa ja hinnastonsa. Rata on osoitteessa Kupittaankatu 10, lyhyen kävelymatkan päässä Kupittaanlahden leikkipaikalta.",
+      "intro": "Kupittaanpuiston minigolf on puiston sisällä oleva erillinen kohde, jota pyörittää oma yrittäjänsä. Se ei kuulu kaupungin maksuttomaan puistotarjontaan, joten radalla on oma kautensa, aukiolonsa ja hinnastonsa. Rata on osoitteessa Kupittaankatu 10, lyhyen kävelymatkan päässä Kupittaanlähteen leikkipaikalta.",
       "blocks": [
         {
           "title": "Sijainti",
@@ -436,7 +450,7 @@
       "faq": [
         {
           "q": "Missä rata on?",
-          "a": "Radan osoite on Kupittaankatu 10, Turku, Kupittaanpuiston sisällä ja lyhyen kävelymatkan päässä Kupittaanlahden leikkipaikalta."
+          "a": "Radan osoite on Kupittaankatu 10, Turku, Kupittaanpuiston sisällä ja lyhyen kävelymatkan päässä Kupittaanlähteen leikkipaikalta."
         },
         {
           "q": "Kuka sitä pyörittää?",
@@ -464,7 +478,7 @@
       "blocks": [
         {
           "title": "Katupysäköinti",
-          "content": "Puistoa ympäröivät kadut – muun muassa Kupittaankatu – tarjoavat eniten paikkoja. Ne ovat kätevän matkan päässä Kupittaanlahden leikkipaikalta, lintulammelta ja Seikkailupuistosta. Tarkista Turun ajankohtaiset maksut, vyöhykkeet ja aikarajat ennen lähtöä."
+          "content": "Puistoa ympäröivät kadut – muun muassa Kupittaankatu – tarjoavat eniten paikkoja. Ne ovat kätevän matkan päässä Kupittaanlähteen leikkipaikalta, lintulammelta ja Seikkailupuistosta. Tarkista Turun ajankohtaiset maksut, vyöhykkeet ja aikarajat ennen lähtöä."
         },
         {
           "title": "Liikuntapaikkojen pysäköintialueet",
@@ -472,7 +486,7 @@
         },
         {
           "title": "Esteetön kulkuyhteys",
-          "content": "Puiston halki kulkeva Kupittaankadun kävelyskäytävä on tasainen ja sopii pyörätuoleille, rollaattoreille ja rattaille. Esteettömimmät reitit ovat puiston länsipäässä, jossa Kupittaanlahden leikkipaikka sijaitsee."
+          "content": "Puiston halki kulkeva Kupittaankadun kävelyskäytävä on tasainen ja sopii pyörätuoleille, rollaattoreille ja rattaille. Esteettömimmät reitit ovat puiston länsipäässä, jossa Kupittaanlähteen leikkipaikka sijaitsee."
         },
         {
           "title": "Milloin ottaa bussi",
@@ -486,7 +500,7 @@
         },
         {
           "q": "Missä on leikkipaikkaa lähin pysäköinti?",
-          "a": "Kupittaankadun ja sen ympäristön kadut ovat lähimpänä Kupittaanlahden leikkipaikkaa (Kupittaankatu 2) ja lintulampea."
+          "a": "Kupittaankadun ja sen ympäristön kadut ovat lähimpänä Kupittaanlähteen leikkipaikkaa (Kupittaankatu 2) ja lintulampea."
         },
         {
           "q": "Miten saavun puistoon esteettömästi?",

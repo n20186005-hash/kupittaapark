@@ -1,4 +1,12 @@
 {
+  "controls": {
+    "language": "Switch language",
+    "theme": "Toggle colour theme",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "closePhoto": "Close enlarged photo",
+    "cookieToggle": "Change {label}"
+  },
   "meta": {
     "title": "Kupittaa Park (Kupittaanpuisto), Turku | Things to Do & Map",
     "description": "Explore Kupittaa Park in Turku, Finland. Discover playgrounds, Adventure Park, the bird pond, minigolf, directions and family-friendly activities."
@@ -200,7 +208,13 @@
       "Century-Old Trees",
       "Outdoor Swimming Pool",
       "Children's Playground",
-      "Lawn Recreation Area"
+      "Lawn Recreation Area",
+      "Garden landscape",
+      "Reflections on the water",
+      "Sculptures and memorials",
+      "Lights after dark",
+      "Outdoor concert",
+      "Winter scenery"
     ],
     "viewAll": "View on Google Maps",
     "showAll": "View All Photos",

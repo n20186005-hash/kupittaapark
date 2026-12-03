@@ -1,4 +1,12 @@
 {
+  "controls": {
+    "language": "Byt språk",
+    "theme": "Byt färgtema",
+    "previousPhoto": "Föregående bild",
+    "nextPhoto": "Nästa bild",
+    "closePhoto": "Stäng den förstorade bilden",
+    "cookieToggle": "Ändra inställningen {label}"
+  },
   "meta": {
     "title": "Kuppisparken i Åbo (Kupittaanpuisto) – lekplatser, fågeldammen och hitta hit",
     "description": "Upptäck Kuppisparken i Åbo: lekplatser, Seikkailupuisto, fågeldammen, bangolf och reseanvisningar. Tips för hela familjen."
@@ -20,7 +28,7 @@
   },
   "intro": {
     "title": "Upptäck Kuppisparken",
-    "description": "Stig in i Kuppisparken och omfamnas av stillsam nordisk grönska – vida gräsmattor, gamla träd, en fågeldamm och slingrande stigar utan kommersiellt brus.\n\nMed sina cirka 24 hektar är parken Åbos största sammanhängande grönområde. Höjdpunkter är fågeldammen, lekplatsen och trafikparken Kupittaanlähde för barn, Seikkailupuisto, en multisportplan och Finlands äldsta utomhusbad.\n\nBesökare rör sig i lugnt tempo – löpare på stigarna, picknick på gräsmattorna, barn som leker. Den gamla källpaviljongen, de klassiska skulpturerna och minnesplattorna ger kulturellt djup. Här finns ingen brådska, bara att stanna upp och finna ro.",
+    "description": "Stig in i Kuppisparken och omfamnas av stillsam nordisk grönska – vida gräsmattor, gamla träd, en fågeldamm och slingrande stigar utan kommersiellt brus.\n\nMed sina cirka 24 hektar är parken Åbos största sammanhängande grönområde. Höjdpunkter är fågeldammen, Kuppiskällans lekpark och trafikparken, Seikkailupuisto, en multisportplan och Finlands äldsta utomhusbad.\n\nBesökare rör sig i lugnt tempo – löpare på stigarna, picknick på gräsmattorna, barn som leker. Den gamla källpaviljongen, de klassiska skulpturerna och minnesplattorna ger kulturellt djup. Här finns ingen brådska, bara att stanna upp och finna ro.",
     "visitGuide": {
       "title": "Praktiska tips",
       "items": [
@@ -36,7 +44,7 @@
         "Finlands äldsta stadspark, grundad på 1820-talet",
         "Finlands äldsta utomhusbad",
         "Den heliga källan med dop traditionen från 1155",
-        "lekplatsen vid Kupittaanlähde, trafikpark och Seikkailupuisto för familjer"
+        "Kuppiskällans lekpark, trafikpark och Seikkailupuisto för familjer"
       ]
     }
   },
@@ -51,7 +59,7 @@
       {
         "id": "architecture",
         "title": "Trädgård och landskap",
-        "content": "På de cirka 24 hektaren utgör vida gräsmattor, formella trädgårdar, slingrande stigar och en fågeldamm kärnan, kompletterade av en gammal källpaviljong, klassiska skulpturer, minnesplattor och århundraden gamla träd.\n\nHär finns Finlands äldsta utomhusbad, lekplatsen vid Kupittaanlähde och Seikkailupuisto. Naturliga landskap och rekreationsanläggningar smälter samman, och planeringen balanserar öppen natur med strukturerad trädgård."
+        "content": "På de cirka 24 hektaren utgör vida gräsmattor, formella trädgårdar, slingrande stigar och en fågeldamm kärnan, kompletterade av en gammal källpaviljong, klassiska skulpturer, minnesplattor och århundraden gamla träd.\n\nHär finns Finlands äldsta utomhusbad, Kuppiskällans lekpark och Seikkailupuisto. Naturliga landskap och rekreationsanläggningar smälter samman, och planeringen balanserar öppen natur med strukturerad trädgård."
       },
       {
         "id": "culture",
@@ -200,7 +208,13 @@
       "Århundraden gamla träd",
       "Utomhusbadet",
       "Lekplatsen",
-      "Gräsmattan"
+      "Gräsmattan",
+      "Trädgårdsmiljö",
+      "Speglingar på vattenytan",
+      "Skulpturer och minnesmärken",
+      "Belysning efter mörkrets inbrott",
+      "Utomhuskonsert",
+      "Vinterlandskap"
     ],
     "viewAll": "Visa i Google Maps",
     "showAll": "Visa alla bilder",
@@ -346,7 +360,7 @@
       {
         "slug": "leikkipuisto",
         "title": "Lekplatser & familj",
-        "desc": "Kupittaanlahti lekplats, trafikpark och Äventyrsparken."
+        "desc": "Kuppiskällans lekpark, trafikpark och Äventyrsparken."
       },
       {
         "slug": "minigolf",
@@ -365,13 +379,13 @@
       }
     ],
     "leikkipuisto": {
-      "metaTitle": "Kupittaanpuistos lekplatser – Kupittaanlahti & trafikpark, Åbo",
-      "metaDescription": "Kupittaanlahti lekplats, trafikpark och Äventyrsparken i Kupittaanpuisto i Åbo: plats, öppettider, åldersrekommendationer och familjetips.",
+      "metaTitle": "Kuppisparkens lekplatser – Kuppiskällans lekpark och trafikparken, Åbo",
+      "metaDescription": "Kuppiskällans lekpark, trafikpark och Äventyrsparken i Kuppisparken i Åbo: plats, öppettider, åldersrekommendationer och familjetips.",
       "title": "Lekplatser och familjefaciliteter",
-      "intro": "Kupittaanpuisto är ett av Åbos bästa familjemål eftersom flera anläggningar för olika åldrar ligger inom samma område. Den av staden drivna lekplatsen Kupittaanlahti ligger längs gångstråket vid Kupittaankatu nära parkens västra ände. I närheten finns även Äventyrsparken (Seikkailupuisto), som drivs av barnkulturcentret Färi, och trafikparken där barn övar trafikregler i miniatyr.",
+      "intro": "Kuppisparken är ett av Åbos bästa familjemål eftersom flera anläggningar för olika åldrar ligger inom samma område. Den av staden drivna Kuppiskällans lekpark ligger längs gångstråket vid Kupittaankatu nära parkens västra ände. I närheten finns även Äventyrsparken (Seikkailupuisto), som drivs av barnkulturcentret Färi, och trafikparken där barn övar trafikregler i miniatyr.",
       "blocks": [
         {
-          "title": "Kupittaanlahti lekplats",
+          "title": "Kuppiskällans lekpark",
           "content": "Adress: Kupittaankatu 2, 20520 Åbo. Lekplatsen ligger längs gångstråket vid början av Kupittaankatu, och på vardagsmorgnar finns stadens ledda lekverksamhet. Övrig tid finns utrustningen tillgänglig som annars i parken, och området är öppet och avgiftsfritt."
         },
         {
@@ -390,7 +404,7 @@
       "faq": [
         {
           "q": "Var ligger lekplatsen?",
-          "a": "Kupittaanlahti lekplats ligger på Kupittaankatu 2, 20520 Åbo, längs gångstråket vid början av Kupittaankatu."
+          "a": "Kuppiskällans lekpark ligger på Kupittaankatu 2, 20520 Åbo, längs gångstråket vid början av Kupittaankatu."
         },
         {
           "q": "När är den öppen?",
@@ -414,11 +428,11 @@
       "metaTitle": "Kupittaanpuisto minigolf – Plats, säsong & priser, Åbo",
       "metaDescription": "Kupittaanpuisto minigolf i Åbo: adress Kupittaankatu 10, säsong, priser och hur den skiljer sig från den avgiftsfria parken.",
       "title": "Kupittaanpuisto minigolf",
-      "intro": "Kupittaanpuisto minigolf är en separat attraktion inne i parken, driven av en egen operatör. Den ingår inte i stadens avgiftsfria parkutbud, så banan har egen säsong, öppettider och priser. Banan ligger på Kupittaankatu 10, en kort promenad från Kupittaanlahti lekplats.",
+      "intro": "Kupittaanpuisto minigolf är en separat attraktion inne i parken, driven av en egen operatör. Den ingår inte i stadens avgiftsfria parkutbud, så banan har egen säsong, öppettider och priser. Banan ligger på Kupittaankatu 10, en kort promenad från Kuppiskällans lekpark.",
       "blocks": [
         {
           "title": "Plats",
-          "content": "Kupittaankatu 10, Åbo, inne i Kupittaanpuisto, en kort promenad från gångstråket. I närheten: lekplats, Äventyrsparken, fågeldammen."
+          "content": "Kupittaankatu 10, Åbo, inne i Kuppisparken, en kort promenad från gångstråket. I närheten: lekplats, Äventyrsparken, fågeldammen."
         },
         {
           "title": "Säsong och öppettider",
@@ -436,7 +450,7 @@
       "faq": [
         {
           "q": "Var ligger banan?",
-          "a": "Banans adress är Kupittaankatu 10, Åbo, inne i Kupittaanpuisto och en kort promenad från Kupittaanlahti lekplats."
+          "a": "Banans adress är Kupittaankatu 10, Åbo, inne i Kuppisparken och en kort promenad från Kuppiskällans lekpark."
         },
         {
           "q": "Vem driver den?",
@@ -457,14 +471,14 @@
       ]
     },
     "pysakointi": {
-      "metaTitle": "Parkering vid Kupittaanpuisto – Bilresa & var du parkerar, Åbo",
-      "metaDescription": "Var du parkerar vid Kupittaanpuisto i Åbo: gatuparkering, parkeringsplatser vid idrottsanläggningarna, stegfri tillgång och kollektivtrafikalternativet.",
+      "metaTitle": "Parkering vid Kuppisparken – Bilresa & var du parkerar, Åbo",
+      "metaDescription": "Var du parkerar vid Kuppisparken i Åbo: gatuparkering, parkeringsplatser vid idrottsanläggningarna, stegfri tillgång och kollektivtrafikalternativet.",
       "title": "Parkering och ankomst med bil",
       "intro": "Kupittaanpuisto ligger i stadsdelen Kupittaa, där det finns både gatuparkering och parkeringsplatser som betjänar Kupittaas idrotts- och evenemangsområden. De flesta hittar en plats snabbt på vardagar, men under stora evenemang och sommarens idrottsdagar fylls platserna tidigt. Denna guide förklarar var platserna finns och när det är bättre att ta bussen.",
       "blocks": [
         {
           "title": "Gatuparkering",
-          "content": "Gatorna som omger parken – bland dem Kupittaankatu – erbjuder flest platser. De ligger bekvämt från Kupittaanlahti lekplats, fågeldammen och Äventyrsparken. Kolla Åbos aktuella avgifter, zoner och tidsgränser innan avfärd."
+          "content": "Gatorna som omger parken – bland dem Kupittaankatu – erbjuder flest platser. De ligger bekvämt från Kuppiskällans lekpark, fågeldammen och Äventyrsparken. Kolla Åbos aktuella avgifter, zoner och tidsgränser innan avfärd."
         },
         {
           "title": "Parkeringsplatser vid idrottsanläggningarna",
@@ -472,7 +486,7 @@
         },
         {
           "title": "Stegfri tillgång",
-          "content": "Gångstråket längs Kupittaankatu genom parken är plant och passar rullstolar, rollatorer och barnvagnar. De mest tillgängliga rutterna finns vid parkens västra ände, där Kupittaanlahti lekplats ligger."
+          "content": "Gångstråket längs Kupittaankatu genom parken är plant och passar rullstolar, rollatorer och barnvagnar. De mest tillgängliga rutterna finns vid parkens västra ände, där Kuppiskällans lekpark ligger."
         },
         {
           "title": "När du tar bussen istället",
@@ -481,12 +495,12 @@
       ],
       "faq": [
         {
-          "q": "Är parkeringen vid Kupittaanpuisto avgiftsfri?",
+          "q": "Är parkeringen vid Kuppisparken avgiftsfri?",
           "a": "Det beror på platsen och Åbos aktuella parkeringsregler. Kolla aktuella avgifter och zoner i stadens parkeringsinformation."
         },
         {
           "q": "Var är parkeringen närmast lekplatsen?",
-          "a": "Gatorna längs och runt Kupittaankatu ligger närmast Kupittaanlahti lekplats (Kupittaankatu 2) och fågeldammen."
+          "a": "Gatorna längs och runt Kupittaankatu ligger närmast Kuppiskällans lekpark (Kupittaankatu 2) och fågeldammen."
         },
         {
           "q": "Hur tar jag mig till parken stegfritt?",
@@ -503,10 +517,10 @@
       ]
     },
     "tapahtumat": {
-      "metaTitle": "Evenemang i Kupittaanpuisto – Åbos program & kalender",
-      "metaDescription": "Kupittaanpuistos mest kända evenemang och var du hittar denna säsongs program i Åbo.",
-      "title": "Evenemang i Kupittaanpuisto",
-      "intro": "Kupittaanpuistos vidsträckta gräsmattor gör den till en av Åbos viktigaste utomhusevenemangsplatser. Stora publikevenemang har hållits här genom åren, och särskilt på sommaren fylls området av musik och sammankomster. Denna webbplats upprätthåller ingen egen evenemangskalender, utan hänvisar till källor som har det aktuella programmet.",
+      "metaTitle": "Evenemang i Kuppisparken – Åbos program & kalender",
+      "metaDescription": "Kuppisparkens mest kända evenemang och var du hittar denna säsongs program i Åbo.",
+      "title": "Evenemang i Kuppisparken",
+      "intro": "Kuppisparkens vidsträckta gräsmattor gör den till en av Åbos viktigaste utomhusevenemangsplatser. Stora publikevenemang har hållits här genom åren, och särskilt på sommaren fylls området av musik och sammankomster. Denna webbplats upprätthåller ingen egen evenemangskalender, utan hänvisar till källor som har det aktuella programmet.",
       "blocks": [
         {
           "title": "Nya musikfestivalen (New Music Festival)",
@@ -527,7 +541,7 @@
       ],
       "faq": [
         {
-          "q": "Vilka evenemang hålls i Kupittaanpuisto?",
+          "q": "Vilka evenemang hålls i Kuppisparken?",
           "a": "Mest kända är Nya musikfestivalen, som parken varit huvudplats för sedan 2008, tillsammans med olika publikevenemang och picknickar. Programmet varierar från år till år."
         },
         {

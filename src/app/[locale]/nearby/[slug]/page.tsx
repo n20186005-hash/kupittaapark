@@ -49,6 +49,8 @@ export default async function NearbyPlace({ params }: Props) {
   const labels = nearbyLabels[locale];
   const guide = visitLabels[locale];
   const details = getNearbyVisit(slug, locale);
+  const city = { en: "Turku", fi: "Turku", sv: "Åbo", zh: "图尔库" }[locale];
+  const address = `${details.address}, ${city}`;
   const [name, history, highlights, visit, photoTip] = place.text[locale];
   const index = localizedUrl(locale, '/nearby');
   const officialName = place.operator === 'unknown' ? undefined : operatorNames[place.operator][locale];
@@ -120,7 +122,7 @@ export default async function NearbyPlace({ params }: Props) {
               <h2 className="font-display text-2xl font-semibold">{guide.facts}</h2>
               <table className="mt-3 w-full max-w-3xl text-left text-sm">
                 <tbody>
-                  {[[guide.type, details.kind], [guide.address, `${details.address}, Turku`], [labels.management, officialName]]
+                  {[[guide.type, details.kind], [guide.address, address], [labels.management, officialName]]
                     .filter(([, value]) => value)
                     .map(([label, value]) => (
                       <tr key={label} className="border-b" style={{ borderColor: 'var(--border-color)' }}>
@@ -193,7 +195,7 @@ export default async function NearbyPlace({ params }: Props) {
               <h3 className="mt-4 font-semibold">{guide.ticketQuestion}</h3>
               <p className="mt-2">{details.fee}</p>
               <h3 className="mt-4 font-semibold">{guide.transport}</h3>
-              <p className="mt-2">{details.address}, Turku. {labels.accessAnswer}</p>
+              <p className="mt-2">{address}. {labels.accessAnswer}</p>
               <a className="mt-2 inline-block underline" href={arrival}>{labels.walk}</a>
               <h3 className="mt-4 font-semibold">{guide.startQuestion}</h3>
               <p className="mt-2">{details.stop}</p>
@@ -211,7 +213,7 @@ export default async function NearbyPlace({ params }: Props) {
 
             <section>
               <h2 className="font-display text-2xl font-semibold">{labels.location}</h2>
-              <p className="mt-3">{details.address}, Turku</p>
+              <p className="mt-3">{address}</p>
               <iframe className="mt-4 h-64 w-full rounded-xl border sm:h-80"
                 style={{ borderColor: 'var(--border-color)' }}
                 title={`${labels.location} · ${name}`} src={mapEmbed} loading="lazy"
