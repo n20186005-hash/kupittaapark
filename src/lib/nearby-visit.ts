@@ -27,7 +27,9 @@ const visits: Record<string, Visit> = {
   'kupittaa-station': { kind: 'rail', address: 'Tykistökatu 2' },
   'veritas-stadion': { kind: 'event', address: 'Hippoksentie 6' },
   'vartiovuori-park': { kind: 'outdoors', address: 'Vartiovuorenpuisto' },
-  luostarinmaki: { kind: 'museum', address: 'Vartiovuorenkatu 2', source: 'https://www.turku.fi/en/luostarinmaki' },
+  luostarinmaki: { kind: 'museum', address: 'Vartiovuorenkatu 2', source: 'https://luostarinmaki.fi/en/opening-times-and-prices/',
+    hours: ['8–31 Dec 2026: Tue–Sun 10:00–17:00, except 23 and 31 Dec 10:00–15:00 and 24–25 Dec closed.', '8.–31.12.2026 ti–su 10–17. 23. ja 31.12. klo 10–15, 24.–25.12. suljettu.', '8–31 dec 2026 tis–sön 10–17. 23 och 31 dec kl. 10–15, stängt 24–25 dec.', '2026 年 12 月 8–31 日周二至周日 10:00–17:00。12 月 23 日和 31 日开放至 15:00，24–25 日闭馆。'],
+    fee: ['Adults €12, ages 7–15 €5, concessions €6, family €29', 'Aikuiset 12 €, 7–15-vuotiaat 5 €, alennusryhmät 6 €, perhe 29 €', 'Vuxna 12 €, 7–15 år 5 €, rabattgrupper 6 €, familj 29 €', '成人 €12，7–15 岁 €5，优惠票 €6，家庭票 €29'] },
   'turku-cathedral': { kind: 'church', address: 'Tuomiokirkonkatu 1', hours: ['Closed for renovation 9 February 2026–2 December 2028', 'Suljettu peruskorjauksen vuoksi 9.2.2026–2.12.2028', 'Stängd för renovering 9.2.2026–2.12.2028', '2026 年 2 月 9 日至 2028 年 12 月 2 日闭馆修缮'], fee: ['Free exterior stop from the public riverbank', 'Ulkoa nähtävissä maksutta jokirannalta', 'Gratis att se utifrån från åstranden', '从公共河岸看外观免费'] },
   'old-great-square': { kind: 'outdoors', address: 'Vanha Suurtori' },
   'sibelius-museum': { kind: 'museum', address: 'Piispankatu 17', source: 'https://sibeliusmuseum.fi/en/', hours: ['Wed and Fri–Sun 11:00–16:00, Thu 11:00–18:00', 'Ke ja pe–su 11–16, to 11–18', 'Ons och fre–sön 11–16, tors 11–18', '周三及周五至周日 11:00–16:00，周四 11:00–18:00'], fee: ['Adults €10, concessions €8, under 18 free', 'Aikuiset 10 €, alennusryhmät 8 €, alle 18-vuotiaat ilmaiseksi', 'Vuxna 10 €, rabattgrupper 8 €, under 18 gratis', '成人 €10，优惠票 €8，18 岁以下免费'] },
@@ -45,7 +47,9 @@ const visits: Record<string, Visit> = {
   'aura-river-tree-avenue': { kind: 'outdoors', address: 'Tuomiokirkkosilta · Aurajoki' },
   'fori-river-ferry': { kind: 'crossing', address: 'Tervahovinkatu ↔ Wechterinkuja', source: 'https://www.turku.fi/liikenne-kadut-ja-kunnossapito/aurajokilautta-fori', hours: ['Summer 06:15–23:00, winter 06:15–21:00', 'Kesällä 6.15–23, talvella 6.15–21', 'Sommar 06.15–23.00, vinter 06.15–21.00', '夏季 06:15–23:00，冬季 06:15–21:00'] },
   'kakola-funicular': { kind: 'crossing', address: 'Linnankatu 55b', hours: ['Weekdays 04:30–01:00, weekends 05:00–00:00', 'Arkisin 4.30–1.00, viikonloppuisin 5.00–24.00', 'Vardagar 04.30–01.00, helger 05.00–24.00', '工作日 04:30–次日 01:00，周末 05:00–24:00'] },
-  'turku-castle': { kind: 'museum', address: 'Linnankatu 80', source: 'https://www.turku.fi/en/turku-castle' },
+  'turku-castle': { kind: 'museum', address: 'Linnankatu 80', source: 'https://turunlinna.fi/en/home-page/',
+    hours: ['Through 31 Dec 2026: Tue–Sun 10:00–17:00. Last entry 30 min before closing.', '31.12.2026 asti ti–su 10–17. Viimeinen sisäänpääsy 30 min ennen sulkemista.', 'Till 31 dec 2026 tis–sön 10–17. Sista insläpp 30 min före stängning.', '截至 2026 年 12 月 31 日，周二至周日 10:00–17:00，闭馆前 30 分钟停止入场。'],
+    fee: ['Adults €18, ages 7–15 €8, concessions €9', 'Aikuiset 18 €, 7–15-vuotiaat 8 €, alennusryhmät 9 €', 'Vuxna 18 €, 7–15 år 8 €, rabattgrupper 9 €', '成人 €18，7–15 岁 €8，优惠票 €9'] },
   'forum-marinum': { kind: 'museum', address: 'Linnankatu 72' },
   'st-michaels-church': { kind: 'church', address: 'Puistokatu 16' },
   'st-martins-church': { kind: 'church', address: 'Huovinkatu 9' },
@@ -95,6 +99,7 @@ export function getNearbyVisit(slug: string, locale: Locale) {
 
 export const visitLabels = {
   en: {
+    timingQuestion: 'When can I visit?', startQuestion: 'Where should I start once I arrive?', photoQuestion: 'Where is a good photo spot?',
     explore: 'Explore', highlights: 'What to see', facts: 'At a glance', type: 'Type', address: 'Address',
     hours: 'Opening hours', tickets: 'Admission', transport: 'Getting there', character: 'History and character',
     route: 'Suggested route', notes: 'Before you go', stay: 'Where to stay', reviews: 'Visitor reviews',
@@ -103,6 +108,7 @@ export const visitLabels = {
     lodging: ['Choose Kupittaa for an early train or a sports event.', 'Choose the Cathedral Quarter or the east bank for evening walks in the old town.', 'Stay near Market Square for food, buses and an easy walk back.', 'Choose the lower Aura riverfront for a waterfront stay, or Market Square for more bus connections.'],
   },
   fi: {
+    timingQuestion: 'Milloin kohteessa voi käydä?', startQuestion: 'Mistä kierros kannattaa aloittaa?', photoQuestion: 'Mistä saa hyvän kuvan?',
     explore: 'Tutustu kohteeseen', highlights: 'Mitä nähdä', facts: 'Perustiedot', type: 'Kohdetyyppi', address: 'Osoite',
     hours: 'Aukioloajat', tickets: 'Pääsymaksut', transport: 'Saapuminen', character: 'Historia ja erityispiirteet',
     route: 'Ehdotettu reitti', notes: 'Hyvä tietää', stay: 'Missä yöpyä', reviews: 'Kävijöiden arviot',
@@ -111,6 +117,7 @@ export const visitLabels = {
     lodging: ['Valitse Kupittaa, kun olet lähdössä aikaisella junalla tai menossa urheilutapahtumaan.', 'Yövy tuomiokirkon ympäristössä tai itärannalla, jos haluat iltakävelylle vanhaan kaupunkiin.', 'Kauppatorin lähellä ravintolat, bussit ja majoitus ovat kävelyetäisyydellä.', 'Valitse Aurajoen alajuoksu jokimaisemien vuoksi tai Kauppatori hyvien bussiyhteyksien takia.'],
   },
   sv: {
+    timingQuestion: 'När kan jag besöka platsen?', startQuestion: 'Var ska jag börja när jag kommer fram?', photoQuestion: 'Var kan jag ta en bra bild?',
     explore: 'Upptäck platsen', highlights: 'Sevärdheter', facts: 'Grunduppgifter', type: 'Typ', address: 'Adress',
     hours: 'Öppettider', tickets: 'Inträde', transport: 'Ta dig hit', character: 'Historia och särdrag',
     route: 'Förslag på rutt', notes: 'Bra att veta', stay: 'Var du kan bo', reviews: 'Besöksrecensioner',
@@ -119,6 +126,7 @@ export const visitLabels = {
     lodging: ['Välj Kuppis för tidiga tåg eller idrottsevenemang.', 'Bo vid domkyrkan eller på östra åstranden för en kvällspromenad i gamla stan.', 'Nära Salutorget har du gångavstånd till restauranger, bussar och boende.', 'Välj nedre Aura å för åutsikt eller Salutorget för fler bussförbindelser.'],
   },
   zh: {
+    timingQuestion: '什么时间可以去？', startQuestion: '到了以后从哪里开始逛？', photoQuestion: '在哪个位置拍照比较好？',
     explore: '探索景点', highlights: '景区特色', facts: '基础信息', type: '类型', address: '地址',
     hours: '开放时间', tickets: '门票价格', transport: '交通方式', character: '发现魅力',
     route: '游览路线', notes: '游览须知', stay: '住宿建议', reviews: '游客评价',

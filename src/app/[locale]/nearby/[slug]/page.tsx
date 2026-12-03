@@ -98,7 +98,6 @@ export default async function NearbyPlace({ params }: Props) {
             <a href={place.source} className="mt-2 inline-block font-medium underline" style={{ color: 'var(--accent)' }}>
               {labels.official}
             </a>
-            <p className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>{labels.verified}</p>
           </section>
 
           <div className="space-y-9">
@@ -188,10 +187,18 @@ export default async function NearbyPlace({ params }: Props) {
 
             <section>
               <h2 className="font-display text-2xl font-semibold">{labels.faq}</h2>
-              <h3 className="mt-3 font-semibold">{labels.accessQuestion}</h3>
-              <p className="mt-2 max-w-3xl leading-relaxed">{labels.accessAnswer}</p>
+              <h3 className="mt-3 font-semibold">{guide.timingQuestion}</h3>
+              <p className="mt-2 max-w-3xl leading-relaxed">{details.hours}</p>
+              <a className="mt-2 inline-block underline" href={details.source ?? place.source}>{labels.official}</a>
               <h3 className="mt-4 font-semibold">{guide.ticketQuestion}</h3>
               <p className="mt-2">{details.fee}</p>
+              <h3 className="mt-4 font-semibold">{guide.transport}</h3>
+              <p className="mt-2">{details.address}, Turku. {labels.accessAnswer}</p>
+              <a className="mt-2 inline-block underline" href={arrival}>{labels.walk}</a>
+              <h3 className="mt-4 font-semibold">{guide.startQuestion}</h3>
+              <p className="mt-2">{details.stop}</p>
+              <h3 className="mt-4 font-semibold">{guide.photoQuestion}</h3>
+              <p className="mt-2">{photoTip}</p>
               <h3 className="mt-4 font-semibold">{labels.nearbyQuestion}</h3>
               <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2" style={{ color: 'var(--accent)' }}>
                 {related.map((other) => (
