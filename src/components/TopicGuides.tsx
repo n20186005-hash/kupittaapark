@@ -49,6 +49,13 @@ export default function TopicGuides() {
             </a>
           ))}
         </div>
+        <h2 className="font-display text-2xl font-semibold mt-12 mb-6">{t('faqTitle')}</h2>
+        {(t.raw('parkFaq') as Array<{ q: string; a: string }>).map(({ q, a }) => (
+          <div key={q} className="mb-5">
+            <h3 className="font-semibold mb-2">{q}</h3>
+            <p style={{ color: 'var(--text-secondary)' }}>{a}</p>
+          </div>
+        ))}
       </div>
     </section>
   );

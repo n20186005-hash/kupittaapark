@@ -8,8 +8,8 @@
     "cookieToggle": "Muuta asetusta {label}"
   },
   "meta": {
-    "title": "Kupittaanpuisto Turku – Tekemistä, leikkipuistot ja saapuminen",
-    "description": "Tutustu Kupittaanpuistoon Turussa: leikkipuistot, Seikkailupuisto, lintulammikko, minigolf ja saapumisohjeet. Vinkit koko perheelle."
+    "title": "Kupittaanpuisto, Turku – liikunta, luistelu ja saapuminen",
+    "description": "Suunnista Kupittaalla leikkipaikalle tai tekojäälle. Katso Kupittaanpuiston kohteiden osoitteet, kesälajit ja mistä tarkistat talven luisteluajat."
   },
   "header": {
     "home": "Etusivu",
@@ -94,12 +94,12 @@
     "title": "Aukioloajat",
     "park": "Puisto",
     "parkTime": "Avoinna ympäri vuoden, 24 h, ei portteja",
-    "pool": "Ulkouimala ja leikkipaikat",
-    "poolSummer": "Kausi 2026: 5.6.–13.9. (päättynyt)",
-    "poolWinter": "Talvella luistelurata (joulu–helmikuu) sään salliessa",
-    "exhibition": "Liikuntatilat ja kentät",
-    "exhibitionSummer": "Kauden aikana avoinna – katso Turun kaupunki",
-    "exhibitionWinter": "Talvella rajoitetusti",
+    "pool": "Maauimala",
+    "poolSummer": "Uimakausi ja aukioloajat vaihtelevat vuosittain.",
+    "poolWinter": "Talvella tekojäätä hoidetaan erikseen monitoimikentällä.",
+    "exhibition": "Kupittaa 3 – monitoimikenttä",
+    "exhibitionSummer": "Kesällä mm. pumptrack ja 3x3-koripallo. Talvella tekojää, Blomberginaukio 6.",
+    "exhibitionWinter": "Tarkista luisteluajat ja huoltotauot ennen lähtöä.",
     "tip": "Tule arkipäivän aamuna – silloin on rauhallisempaa ja valo pehmeä, ihanteellinen kävelyyn"
   },
   "tickets": {
@@ -358,6 +358,11 @@
   "topics": {
     "links": [
       {
+        "slug": "tekojaa",
+        "title": "Kupittaan tekojää ja luistelumato",
+        "desc": "Mille kentälle kannattaa suunnata? Katso osoite, luistinvuokraus ja huoltotauot."
+      },
+      {
         "slug": "leikkipuisto",
         "title": "Leikkipuistot ja perheet",
         "desc": "Kupittaanlähteen leikkipaikka, liikennepuisto ja Seikkailupuisto."
@@ -564,6 +569,81 @@
     },
     "faqTitle": "Usein kysytyt kysymykset",
     "guidesTitle": "Oppaat ja käytännön tiedot",
-    "readMore": "Lue opas"
+    "readMore": "Lue opas",
+    "tekojaa": {
+      "metaTitle": "Kupittaan tekojääkenttä Turussa – osoite, vuokraus ja luisteluajat",
+      "metaDescription": "Kupittaan tekojää on monitoimikentällä, Blomberginaukio 6. Tarkista Turun kaupungilta päivän vuorot, huoltotauot ja luistelumadon tilanne.",
+      "title": "Luistelu Kupittaalla – tekojääkenttä vai luistelumato?",
+      "intro": "Kun haluat vuokrata luistimet tai luistella kaukalon vieressä, valitse kartalta Kupittaan monitoimikenttä (Kupittaa 3), Blomberginaukio 6, 20520 Turku. Pelkkä Kupittaanpuisto vie puiston yleiselle karttamerkille.",
+      "city": "Turun kaupungin aukioloajat ja hinnat",
+      "maps": "Monitoimikenttä kartalla",
+      "news": "Kaupungin tiedote luistelumadosta",
+      "blocks": [
+        {
+          "title": "Kaksi eri jääaluetta",
+          "content": "Monitoimikentällä on kaukalo ja erillinen vapaa luistelualue. Puistossa kiertävä luistelumato on oma ratansa. Kaupunki ilmoitti 16.12.2026, että radan korjaus jatkuu vuodenvaihteen yli. Uutta avauspäivää ei tiedotteessa annettu."
+        },
+        {
+          "title": "Ennen kuin lähdet jäälle",
+          "content": "Valitse kaupungin sivulta käyntipäivä ja tarkista myös huoltotauko. Jos saavut juuri ennen taukoa, varaa luistimet vasta seuraavalle vuorolle. Tarkista vuokraamon palveluajat erikseen."
+        },
+        {
+          "title": "Kun jäätä ei ole",
+          "content": "Kupittaa 3:n kesälajeihin kuuluvat pöytätennis, salibandy ja 3x3-koripallo. Alueella on myös pumptrack. Tarkista kentän käyttöajat kaupungin sivulta Timmi-varauskalenterista."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Onko luistelu maksutonta?",
+          "a": "Monitoimikentän tekojää on yleensä maksullinen. Kaupunki voi tarjota maksuttomia vuoroja tiettyinä päivinä ja kellonaikoina."
+        },
+        {
+          "q": "Saako paikan päältä luistimet?",
+          "a": "Kentän yhteydessä on luistinvuokraamo, joka myös teroittaa luistimia. Tarkista kokojen saatavuus vuokraamosta."
+        },
+        {
+          "q": "Milloin jää huolletaan?",
+          "a": "Kaupungin ilmoittama tavallinen tauko on arkisin klo 16–17 ja viikonloppuisin klo 13–14. Silloin jäällä ei saa luistella. Tarkista päivän poikkeukset."
+        },
+        {
+          "q": "Missä lapsi voi harjoitella ilman mailaa?",
+          "a": "Valitse kaukalon vieressä oleva vapaa luistelualue ja noudata kentän opasteita."
+        },
+        {
+          "q": "Jos luistelumato on suljettu, voiko silti luistella?",
+          "a": "Katso monitoimikentän omat aukioloajat. Radan remontti ei yksin kerro, onko kenttä auki."
+        },
+        {
+          "q": "Voiko joulukuun vuoroihin luottaa jo syksyllä?",
+          "a": "Jääkaudella ei ole pysyvää alkupäivää. Odota kaupungin kausitiedotetta ja varmista vuoro vielä lähtöpäivänä."
+        }
+      ]
+    },
+    "parkFaq": [
+      {
+        "q": "Mitä nimeä käytän kartalla?",
+        "a": "Kupittaanpuisto, ruotsiksi Kuppisparken, on Turussa Kupittaan alueella. Hae puistoa koko nimellä, sillä Kupittaa voi tarkoittaa myös asemaa."
+      },
+      {
+        "q": "Mistä leikkipaikalle pääsee?",
+        "a": "Kupittaanlähteen leikkipaikalle pääset Kupittaankadun alkupään kävelykäytävältä. Käytä osoitetta Kupittaankatu 2."
+      },
+      {
+        "q": "Mihin suunnistan luistinten kanssa?",
+        "a": "Valitse monitoimikenttä, Blomberginaukio 6. Luistelumato on erillinen rata."
+      },
+      {
+        "q": "Maksaako puistoon pääsy?",
+        "a": "Puistoon pääsee maksutta. Minigolfilla, maauimalalla ja tekojäällä on omat hinnastonsa."
+      },
+      {
+        "q": "Mitä kentällä voi tehdä kesällä?",
+        "a": "Kupittaa 3:ssa voi pelata esimerkiksi pöytätennistä tai 3x3-koripalloa. Tarkista varaukset Timmistä."
+      },
+      {
+        "q": "Ovatko liikuntapaikat auki ympäri vuorokauden?",
+        "a": "Puistossa voi kävellä mihin aikaan tahansa. Tarkista uimala ja tekojää erikseen kaupungin sivuilta."
+      }
+    ]
   }
 }

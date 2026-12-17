@@ -8,8 +8,8 @@
     "cookieToggle": "Ändra inställningen {label}"
   },
   "meta": {
-    "title": "Kuppisparken i Åbo (Kupittaanpuisto) – lekplatser, fågeldammen och hitta hit",
-    "description": "Upptäck Kuppisparken i Åbo: lekplatser, Seikkailupuisto, fågeldammen, bangolf och reseanvisningar. Tips för hela familjen."
+    "title": "Kuppisparken i Åbo – idrott, skridskoåkning och vägbeskrivning",
+    "description": "Hitta till Kuppisparken (Kupittaanpuisto), välj väg till lekplatsen eller konstisen och kontrollera säsongens tider för idrottsplatserna."
   },
   "header": {
     "home": "Startsida",
@@ -94,12 +94,12 @@
     "title": "Öppettider",
     "park": "Parken",
     "parkTime": "Öppen året om, dygnets alla timmar, inga grindar",
-    "pool": "Utomhusbad och lekplatser",
-    "poolSummer": "Säsong 2026: 5.6.–13.9. (avslutad)",
-    "poolWinter": "Vintertid skridskobana (dec–feb) när vädret tillåter",
-    "exhibition": "Idrottsanläggningar och planer",
-    "exhibitionSummer": "Öppet under säsongen – se Åbo stad",
-    "exhibitionWinter": "Begränsat på vintern",
+    "pool": "Friluftsbadet",
+    "poolSummer": "Badperioden och öppettiderna varierar från år till år.",
+    "poolWinter": "På vintern finns konstisen på den separata allaktivitetsplanen.",
+    "exhibition": "Kuppis 3 – allaktivitetsplanen",
+    "exhibitionSummer": "Pumptrack och 3x3-basket på sommaren. Konstis på vintern vid Blomberginaukio 6.",
+    "exhibitionWinter": "Kontrollera åktider och servicepauser innan du åker.",
     "tip": "Kom en vardagsmorgon – då är det lugnt och ljuset mjukt, idealiskt för promenader"
   },
   "tickets": {
@@ -358,6 +358,11 @@
   "topics": {
     "links": [
       {
+        "slug": "tekojaa",
+        "title": "Skridskoåkning i Kuppis",
+        "desc": "Hitta till konstisen och kolla uthyrning, servicepauser och läget på skridskobanan."
+      },
+      {
         "slug": "leikkipuisto",
         "title": "Lekplatser & familj",
         "desc": "Kuppiskällans lekpark, trafikpark och Äventyrsparken."
@@ -564,6 +569,81 @@
     },
     "faqTitle": "Vanliga frågor",
     "guidesTitle": "Guider & praktisk info",
-    "readMore": "Läs guiden"
+    "readMore": "Läs guiden",
+    "tekojaa": {
+      "metaTitle": "Konstisen i Kuppis, Åbo – åktider, adress och uthyrning",
+      "metaDescription": "Hitta konstisen på Blomberginaukio 6 i Åbo. Kontrollera stadens åktider, servicepauser och läget på den separata skridskoslingan.",
+      "title": "Åka skridskor i Kuppisparken i Åbo",
+      "intro": "Vill du hyra skridskor eller åka bredvid rinken? Sök på Kupittaan monitoimikenttä (Kuppis 3), Blomberginaukio 6, 20520 Åbo. Parkens kartnål visar inte exakt var planen ligger.",
+      "city": "Åbo stads öppettider och priser",
+      "maps": "Visa planen på kartan",
+      "news": "Stadens meddelande om skridskoslingan",
+      "blocks": [
+        {
+          "title": "Planen och slingan",
+          "content": "På planen finns en rink med sarg och ett separat område för fri åkning. Skridskoslingan genom parken heter Luistelumato. Den 16 december 2026 meddelade staden att reparationerna fortsätter över årsskiftet. Något öppningsdatum angavs inte."
+        },
+        {
+          "title": "Planera kring servicepausen",
+          "content": "Kontrollera dagens tider hos staden innan du hyr skridskor. Kommer du strax före en paus lönar det sig att vänta med hyran tills isen öppnar igen. Kontrollera uthyrningens öppettider separat."
+        },
+        {
+          "title": "Sommar på Kuppis 3",
+          "content": "Här finns bordtennis, innebandy, 3x3-basket och en pumptrack. Följ länken till bokningskalendern Timmi på stadens sida för att se när planen är upptagen."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Är det gratis att åka?",
+          "a": "Konstisen är vanligen avgiftsbelagd. Staden kan erbjuda gratis åkning vissa dagar och tider."
+        },
+        {
+          "q": "Kan jag hyra eller slipa skridskor?",
+          "a": "Uthyrningen vid planen erbjuder också slipning. Fråga om rätt storlek finns innan du betalar inträde."
+        },
+        {
+          "q": "När måste jag gå av isen?",
+          "a": "Staden anger normalt service kl. 16–17 på vardagar och kl. 13–14 på helger. Då får ingen åka. Kontrollera eventuella undantag samma dag."
+        },
+        {
+          "q": "Var kan barn öva utan klubba?",
+          "a": "Välj området för fri åkning bredvid rinken och följ skyltningen på plats."
+        },
+        {
+          "q": "Kan jag åka om slingan är stängd?",
+          "a": "Kontrollera planens egna tider. Konstisen kan vara öppen medan slingan repareras."
+        },
+        {
+          "q": "När börjar vintersäsongen?",
+          "a": "Startdatumet varierar. Läs stadens besked om säsongsstarten och kontrollera tiden på nytt samma dag."
+        }
+      ]
+    },
+    "parkFaq": [
+      {
+        "q": "Vilket namn ska jag söka på?",
+        "a": "Kuppisparken heter Kupittaanpuisto på finska. En sökning på Kuppis kan också visa stadsdelen eller stationen."
+      },
+      {
+        "q": "Hur hittar jag lekplatsen?",
+        "a": "Använd Kupittaankatu 2 för lekplatsen Kupittaanlähde. Följ gångvägen i början av gatan."
+      },
+      {
+        "q": "Vart går jag med skridskorna?",
+        "a": "Sök på Blomberginaukio 6 för allaktivitetsplanen. Skridskoslingan är separat."
+      },
+      {
+        "q": "Kostar det att gå in i parken?",
+        "a": "Det är gratis att promenera i parken. Minigolfen, friluftsbadet och konstisen har egna priser."
+      },
+      {
+        "q": "Vad kan jag spela på sommaren?",
+        "a": "Prova bordtennis eller 3x3-basket på Kuppis 3. Kontrollera bokningarna i Timmi."
+      },
+      {
+        "q": "Är idrottsplatserna öppna dygnet runt?",
+        "a": "Du kan promenera i parken när som helst. Kontrollera stadens tider för badet och konstisen var för sig."
+      }
+    ]
   }
 }

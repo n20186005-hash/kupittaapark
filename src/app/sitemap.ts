@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const { canonical, languages } = buildAlternates(locale, path);
       return {
         url: canonical,
-        lastModified: new Date((path === '/' || path.startsWith('/nearby')) ? '2026-11-20' : '2026-10-08'),
+        lastModified: new Date(path === '/' || path === '/topics/tekojaa' ? '2026-12-17' : path.startsWith('/nearby') ? '2026-11-20' : '2026-10-08'),
         alternates: { languages },
       };
     }),

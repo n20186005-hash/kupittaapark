@@ -89,6 +89,14 @@ function TopicContent({ slug }: { slug: string }) {
         <p className="text-base leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
           {topic.intro}
         </p>
+        {slug === 'tekojaa' && (
+          <div className="flex flex-wrap gap-x-6 gap-y-3 mb-8 underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+            <a href="https://www.turku.fi/toimipaikat/kupittaan-monitoimikentta">{topic.city}</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Blomberginaukio%206%2C%2020520%20Turku%2C%20Finland">{topic.maps}</a>
+            <a href="https://www.turku.fi/ajankohtaista/kupittaan-luistelumadon-korjauksen-valmistuminen-siirtyy">{topic.news}</a>
+            <a href={homeHref + '/topics/pysakointi'}>{messages.topics.pysakointi.title}</a>
+          </div>
+        )}
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="space-y-8">

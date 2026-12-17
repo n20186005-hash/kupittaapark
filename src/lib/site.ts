@@ -46,7 +46,7 @@ export const OFFICIAL_LINKS = {
 
 /** Slugs for the topic guides. Kept identical across locales so
  *  switching language preserves the current page. */
-export const TOPIC_SLUGS = ['leikkipuisto', 'minigolf', 'pysakointi', 'tapahtumat'] as const;
+export const TOPIC_SLUGS = ['leikkipuisto', 'minigolf', 'pysakointi', 'tapahtumat', 'tekojaa'] as const;
 export type TopicSlug = (typeof TOPIC_SLUGS)[number];
 
 export function localizedUrl(locale: Locale, path: string): string {

@@ -8,8 +8,8 @@
     "cookieToggle": "Change {label}"
   },
   "meta": {
-    "title": "Kupittaa Park (Kupittaanpuisto), Turku | Things to Do & Map",
-    "description": "Explore Kupittaa Park in Turku, Finland. Discover playgrounds, Adventure Park, the bird pond, minigolf, directions and family-friendly activities."
+    "title": "Kupittaa Park, Turku – sports, ice skating and park access",
+    "description": "Find Kupittaanpuisto in Turku, choose the right approach for the playground or ice rink and check seasonal sports facilities before you travel."
   },
   "header": {
     "home": "Home",
@@ -94,12 +94,12 @@
     "title": "Opening Hours",
     "park": "Park Opening",
     "parkTime": "Open year-round, 24 hours, no access restrictions",
-    "pool": "Outdoor Pool & Play Facilities",
-    "poolSummer": "Season 2026: 5 June–13 September (season ended)",
-    "poolWinter": "Winter skating track (Dec–Feb) when conditions allow",
-    "exhibition": "Sports Halls & Activity Areas",
-    "exhibitionSummer": "Open during the season — see City of Turku",
-    "exhibitionWinter": "Limited winter opening",
+    "pool": "Outdoor pool",
+    "poolSummer": "Swimming dates and hours vary by season.",
+    "poolWinter": "Winter skating is at the separate multi-purpose field.",
+    "exhibition": "Kupittaa 3 multi-purpose field",
+    "exhibitionSummer": "Summer pump track and 3x3 basketball. Winter ice rink at Blomberginaukio 6.",
+    "exhibitionWinter": "Check skating sessions and ice maintenance breaks before setting out.",
     "tip": "Visit on weekday mornings for fewer crowds and soft lighting, ideal for strolling and photography"
   },
   "tickets": {
@@ -358,6 +358,11 @@
   "topics": {
     "links": [
       {
+        "slug": "tekojaa",
+        "title": "Ice skating at Kupittaa",
+        "desc": "Find the rink, skate hire and maintenance breaks, and check the separate skating trail."
+      },
+      {
         "slug": "leikkipuisto",
         "title": "Playgrounds & Family",
         "desc": "Kupittaanlähde Playground, traffic park and Adventure Park."
@@ -564,6 +569,81 @@
     },
     "faqTitle": "Frequently Asked Questions",
     "guidesTitle": "Guides & Practical Info",
-    "readMore": "Read guide"
+    "readMore": "Read guide",
+    "tekojaa": {
+      "metaTitle": "Kupittaa ice rink, Turku – skating hours, directions and skate hire",
+      "metaDescription": "Head to Blomberginaukio 6 for Kupittaa’s outdoor ice rink. Check City of Turku sessions, skate rental and the separate skating trail before you go.",
+      "title": "Ice skating at Kupittaa Park in Turku",
+      "intro": "For skate hire and open skating beside the boards, navigate to Kupittaan monitoimikenttä (Kupittaa 3), Blomberginaukio 6, 20520 Turku. The general park pin can leave you looking for the rink on foot.",
+      "city": "City of Turku hours and prices",
+      "maps": "Find the field on Google Maps",
+      "news": "City update on the skating trail",
+      "blocks": [
+        {
+          "title": "The rink and the winding trail",
+          "content": "The field has a boarded rink and a separate open skating area. The winding trail through the park is called Luistelumato. On 16 December 2026 Turku announced that trail repairs would continue into the new year without a confirmed reopening date."
+        },
+        {
+          "title": "Plan around the ice resurfacing break",
+          "content": "Check the city listing for your day before hiring skates. If you arrive just before maintenance, wait until the ice reopens to start your rental. Check the rental counter’s hours separately."
+        },
+        {
+          "title": "Summer at Kupittaa 3",
+          "content": "The field offers table tennis, floorball, 3x3 basketball and a pump track. Follow the Timmi booking calendar link on the city page to see when the field is in use."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is skating free?",
+          "a": "The artificial ice rink normally charges admission. Free sessions can apply to specific dates and times, so check the city listing for your visit."
+        },
+        {
+          "q": "Can I rent or sharpen skates?",
+          "a": "The rental service at the field also sharpens skates. Ask the counter about sizes before buying admission."
+        },
+        {
+          "q": "When must I leave the ice?",
+          "a": "The city lists routine maintenance from 4 to 5 pm on weekdays and 1 to 2 pm at weekends. Skating stops during these breaks. Check for changes on the day."
+        },
+        {
+          "q": "Where can a beginner practise without a stick?",
+          "a": "Look for the open skating area beside the boarded rink and follow the signs for the session."
+        },
+        {
+          "q": "Can I skate if the trail is closed?",
+          "a": "Check the multi-purpose field’s own schedule. Trail works can continue while the field is open."
+        },
+        {
+          "q": "Can I count on ice in early winter?",
+          "a": "The season has no fixed start date. Look for Turku’s opening announcement and check the session again before setting out."
+        }
+      ]
+    },
+    "parkFaq": [
+      {
+        "q": "Which park name should I search for?",
+        "a": "Kupittaanpuisto is the Finnish name for Kupittaa Park, or Kuppisparken in Swedish. Kupittaa alone can also point to the district or station."
+      },
+      {
+        "q": "How do I approach the playground?",
+        "a": "Use Kupittaankatu 2 for the Kupittaanlähde playground and follow the pedestrian path at the start of the street."
+      },
+      {
+        "q": "Where should I go with skates?",
+        "a": "Use Blomberginaukio 6 for the multi-purpose field. The winding skating trail is separate."
+      },
+      {
+        "q": "Is park entry free?",
+        "a": "Walking through the park is free. Mini golf, the outdoor pool and the winter rink have separate prices."
+      },
+      {
+        "q": "What can I play in summer?",
+        "a": "Try table tennis or 3x3 basketball at Kupittaa 3. Check Timmi for field bookings first."
+      },
+      {
+        "q": "Are sports facilities open all night?",
+        "a": "You can walk through the park at any hour. Check the city’s separate hours for the pool and ice rink."
+      }
+    ]
   }
 }
