@@ -8,6 +8,7 @@ import { buildAlternates, TOPIC_SLUGS } from '@/lib/site';
 const PATHS = [
   '/',
   '/nearby',
+  '/turku-route-map',
   ...places.map(({ slug }) => `/nearby/${slug}`),
   '/privacy-policy',
   '/terms-of-service',
@@ -20,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const { canonical, languages } = buildAlternates(locale, path);
       return {
         url: canonical,
-        lastModified: new Date(path === '/' || path === '/topics/tekojaa' ? '2026-12-17' : path.startsWith('/nearby') ? '2026-11-20' : '2026-10-08'),
+        lastModified: new Date(path === '/turku-route-map' ? '2026-12-30' : path === '/' || path === '/topics/tekojaa' ? '2026-12-17' : path.startsWith('/nearby') ? '2026-11-20' : '2026-10-08'),
         alternates: { languages },
       };
     }),

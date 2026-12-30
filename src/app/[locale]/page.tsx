@@ -16,6 +16,7 @@ import Reviews from '@/components/Reviews';
 import MapEmbed from '@/components/MapEmbed';
 import TopicGuides from '@/components/TopicGuides';
 import Footer from '@/components/Footer';
+import { guides } from '@/lib/turku-routes';
 import NearbyGuides from '@/components/NearbyGuides';
 import { routing } from '@/i18n/routing';
 import { hasLocale } from 'next-intl';
@@ -71,6 +72,11 @@ export default async function HomePage({
         <TransportSection />
         <InfoSection />
         <RouteSection />
+        <div className="px-4 py-6 text-center" style={{ background: 'var(--bg-secondary)' }}>
+          <a className="inline-block py-3 underline underline-offset-4 font-semibold" href={`/${locale}/turku-route-map`}>
+            {guides[locale].heading} →
+          </a>
+        </div>
         <PhotoSpotsSection />
         <HotelsSection />
         <Gallery />
